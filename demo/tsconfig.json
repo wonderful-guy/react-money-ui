@@ -1,0 +1,11 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": ["node", "vite/client"],
+    "paths": {
+      "react-money-ui": ["../src/index.ts"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}
