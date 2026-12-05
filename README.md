@@ -6,6 +6,10 @@ Money inputs for React that read and write integer minor units: a currency input
 
 **Live demo:** https://wonderful-guy.github.io/react-money-ui/
 
+![Screenshot](docs/screenshot.png)
+
+The demo is a playground. Each component sits in a live card with controls for its props, the current value in minor units and the JSX that matches the controls.
+
 Most money inputs are a number input plus `parseFloat`. That breaks in three places: `0.1 + 0.2` style float errors, locales that write `1.234,56`, and the caret jumping to the end every time a thousands separator is added. This library keeps amounts as integers (cents, yen, fils) end to end, reads separators from `Intl`, and treats caret position as part of the job. No runtime dependencies.
 
 ## Install
